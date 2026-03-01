@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HireReady - Smart Interview Prep</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>HireReady 🚀</h1>
+        <p class="subtitle">Smart Interview Preparation Portal</p>
+
+        <!-- Role Selection -->
+        <div class="card">
+            <h2>Select Role</h2>
+            <select id="roleSelect">
+                <option value="">-- Choose Role --</option>
+                <option value="frontend">Frontend Developer</option>
+                <option value="datascience">Data Scientist</option>
+                <option value="java">Java Developer</option>
+            </select>
+            <button id="startBtn">Start Preparation</button>
+        </div>
+
+        <!-- Question Section -->
+        <div class="card hidden" id="questionSection">
+            <h2>Interview Question</h2>
+            <p id="questionText"></p>
+            <button id="nextQuestion">Next Question</button>
+        </div>
+
+        <!-- Quiz Section -->
+        <div class="card hidden" id="quizSection">
+            <h2>Mini Quiz</h2>
+            <p id="quizQuestion"></p>
+
+            <div class="options">
+                <button class="optionBtn"></button>
+                <button class="optionBtn"></button>
+                <button class="optionBtn"></button>
+                <button class="optionBtn"></button>
+            </div>
+
+            <p id="scoreDisplay">Score: 0</p>
+        </div>
+
+        <!-- Progress Section -->
+        <div class="card">
+            <h2>Progress</h2>
+            <p id="highScore">High Score: 0</p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
